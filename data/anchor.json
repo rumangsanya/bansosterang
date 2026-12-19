@@ -1,0 +1,14 @@
+{
+ "tx_hash": "0fde707dd5cb7b6a64308c5d9dae6d85837fbfc79ca387fb2b3a8ae025bda83a",
+ "ledger": 6302026,
+ "account": "GDK5MIUPOVTAV6NGX6JLC6BK6CAESICTEBXV4PCFALXH7V2I357XVP6L",
+ "memo_hash": "8bc390f82285f0c42ca4cb83519f316df75f13362d93a453356e800f5cda5a22",
+ "horizon": {
+  "hash": "0fde707dd5cb7b6a64308c5d9dae6d85837fbfc79ca387fb2b3a8ae025bda83a",
+  "ledger": 6302026,
+  "memo_type": "hash",
+  "memo": "i8OQ+CKF8MQspMuDUZ8xbfdfEzYtk6RTNW6AD1zaWiI=",
+  "successful": true,
+  "created_at": "2026-12-17T18:56:24Z"
+ }
+}
